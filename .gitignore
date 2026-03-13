@@ -1,0 +1,14 @@
+backend/node_modules/
+frontend/node_modules/
+
+.env
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+frontend/build/
+frontend/.cache/
+
+.DS_Store
+Thumbs.db
